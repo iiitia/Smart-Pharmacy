@@ -65,9 +65,9 @@ User → Frontend (React)
 ⬇  
 Backend APIs (Flask / FastAPI)  
 ⬇  
-AI Models + OCR Processing  
+AI Models + OCR Processing 
 ⬇  
-Database / External APIs  
+Database / External APIs(Postgres SQL)
 ⬇  
 Results returned to user
 
@@ -129,17 +129,6 @@ npm run dev
 
 ---
 
-## 📸 Screenshots
-
-Add screenshots of your application UI here.
-
-Example:
-- Homepage
-- Medicine search
-- Pharmacy finder
-- Prescription upload
-
----
 
 ## 🚀 Future Improvements
 
