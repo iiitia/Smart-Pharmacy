@@ -1,4 +1,4 @@
-# 🏥 Smart Pharmacy – AI Powered Medicine Recommendation System
+# 🏥 Smart Pharmacy – AI Powered Medicine Recommendation integrated with pharmacy ineventory System
 
 Smart Pharmacy is a **full-stack healthcare platform** designed to simplify the process of finding medicines, analyzing prescriptions, and locating nearby pharmacies.  
 The system integrates **AI, OCR, and location-based services** to provide intelligent healthcare assistance.
