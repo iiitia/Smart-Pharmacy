@@ -6,8 +6,6 @@
 ![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![React](https://img.shields.io/badge/React-18+-61DAFB?style=for-the-badge&logo=react&logoColor=black)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-15+-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
-![Status](https://img.shields.io/badge/Status-Active-brightgreen?style=for-the-badge)
 
 > **A full-stack healthcare platform that uses OCR, Hybrid Semantic Search (MiniLM + BioBERT), and a RAG-based pipeline to intelligently match prescriptions to pharmacy inventory — and recommend alternatives when medicines are unavailable.**
 
@@ -641,8 +639,8 @@ This project is licensed under the **MIT License** — see the [LICENSE](LICENSE
 ## 👤 Author
 
 **Shruti**
-- GitHub: [@yourusername](https://github.com/iiitia/Smart-Pharmacy-Full-stack-project)
-- LinkedIn: [linkedin.com/in/yourprofile](https://www.linkedin.com/in/shruti-jha-366668252/)
+- GitHub: [github](https://github.com/iiitia/Smart-Pharmacy-Full-stack-project)
+- LinkedIn: [linkedin](https://www.linkedin.com/in/shruti-jha-366668252/)
 
 ---
 
