@@ -1,0 +1,13 @@
+symptoms,medicine,disease
+fever headache,paracetamol,Flu
+fever headache,dolo650,Flu
+fever headache,crocin,Flu
+cough cold,cetirizine,Common Cold
+cough cold,loratadine,Common Cold
+cough cold,levocetirizine,Common Cold
+high sugar,metformin,Diabetes
+high sugar,glimepiride,Diabetes
+high sugar,insulin,Diabetes
+infection,azithromycin,Bacterial Infection
+infection,amoxicillin,Bacterial Infection
+infection,cefixime,Bacterial Infection

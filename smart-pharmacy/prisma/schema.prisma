@@ -1,0 +1,60 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id       Int    @id @default(autoincrement())
+  name     String
+  email    String @unique
+  password String
+  role     String @default("USER")
+
+  phone     String?
+  address   String?
+  latitude  Float?
+  longitude Float?
+
+  inventory    Inventory[]
+  reminders    Reminder[]
+  Prescription Prescription[]
+}
+
+model Inventory {
+  id       Int    @id @default(autoincrement())
+  medicine String
+  stock    Int
+  price    Float
+  category String
+
+  userId Int
+  user   User @relation(fields: [userId], references: [id])
+}
+
+model Prescription {
+  id        Int      @id @default(autoincrement())
+  fileUrl   String
+  createdAt DateTime @default(now())
+
+  user   User @relation(fields: [userId], references: [id])
+  userId Int
+}
+
+model Reminder {
+  id        Int      @id @default(autoincrement())
+  medicine  String
+  time      String
+  userId    Int
+  user      User     @relation(fields: [userId], references: [id])
+  createdAt DateTime @default(now())
+}
+
+enum Role {
+  USER
+  PHARMACY
+  ADMIN
+}
